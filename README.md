@@ -1,2 +1,3 @@
 # a-llm-from-scratch
 Creating a GPT-3 .....
+![alt text](image.png)
